@@ -6,7 +6,7 @@
 **Building cloud services, market data systems, and AI developer tools**
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Software+Engineer+Intern+at+RBC;C%2B%2B+order+books+%26+streaming+market+data;AI+developer+tools+%26+LLM+fine-tuning;Open+to+SWE+%2F+ML+Co-op+%7C+Winter+2027" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Incoming+Software+Engineer+Intern+at+Amazon;Software+Engineer+Intern+at+RBC;C%2B%2B+order+books+%26+streaming+market+data;AI+developer+tools+%26+LLM+fine-tuning" alt="Typing SVG" />
 </a>
 
 📍 Toronto, Ontario, Canada
@@ -52,7 +52,7 @@ I study **Computer Science at the University of Waterloo** and **Business Admini
 
 * 🏦 **Current work:** AWS and OpenShift services, REST and GraphQL APIs, and a migration to official Snowflake SDKs.
 * 🔭 **Recent project:** Prediction Markets Order Flow, with a C++20 order-book engine and durable market data capture.
-* 🔍 **Seeking:** SWE / ML Engineer Co-op opportunities for **Winter 2027**.
+* 📦 **Upcoming:** Software Engineer Intern at Amazon from **January to April 2027**.
 
 ---
 
@@ -165,6 +165,9 @@ I study **Computer Science at the University of Waterloo** and **Business Admini
 
 ## 💼 Professional Experience
 
+### 📦 Incoming Software Engineer Intern @ Amazon
+*Toronto, ON · Jan 2027 to Apr 2027*
+
 ### 🏦 Software Engineer Intern @ RBC Wealth Management
 *Toronto, ON · Sept 2026 to Present*
 
@@ -210,4 +213,4 @@ I study **Computer Science at the University of Waterloo** and **Business Admini
   </a>
 </p>
 
-<!-- Keywords: Machine Learning Engineer · LLM Fine-Tuning · QLoRA · PyTorch · AI Agents · Full-Stack Developer · Python · TypeScript · React · Next.js · FastAPI · Data Engineering · AWS · Docker · Quantitative Finance · SWE Co-op Winter 2027 -->
+<!-- Keywords: Machine Learning Engineer · LLM Fine-Tuning · QLoRA · PyTorch · AI Agents · Full-Stack Developer · Python · TypeScript · React · Next.js · FastAPI · Data Engineering · AWS · Docker · Quantitative Finance -->
