@@ -1,7 +1,7 @@
-const fs = require('fs');
+const fs = require('node:fs');
 
-const GRAPHQL_ENDPOINT = "https://leetcode.com/graphql";
-const USERNAME = "Jerry_lin23";
+const GRAPHQL_ENDPOINT = 'https://leetcode.com/graphql';
+const USERNAME = 'Jerry_lin23';
 
 async function getLeetCodeStats() {
   const query = `
@@ -22,10 +22,10 @@ async function getLeetCodeStats() {
   `;
 
   const response = await fetch(GRAPHQL_ENDPOINT, {
-    method: "POST",
+    method: 'POST',
     headers: {
-      "content-type": "application/json",
-      referer: "https://leetcode.com",
+      'content-type': 'application/json',
+      referer: 'https://leetcode.com',
     },
     body: JSON.stringify({
       query,
@@ -40,216 +40,122 @@ async function getLeetCodeStats() {
   const payload = await response.json();
   const matchedUser = payload.data?.matchedUser;
   if (!matchedUser) {
-    throw new Error("User not found");
+    throw new Error('User not found');
   }
 
   const stats = matchedUser.submitStats.acSubmissionNum;
-  const countFor = (diff) => stats.find(item => item.difficulty === diff)?.count ?? 0;
+  const countFor = (diff) => stats.find((item) => item.difficulty === diff)?.count ?? 0;
 
   return {
     username: matchedUser.username,
-    solved: countFor("All"),
-    easy: countFor("Easy"),
-    medium: countFor("Medium"),
-    hard: countFor("Hard"),
+    solved: countFor('All'),
+    easy: countFor('Easy'),
+    medium: countFor('Medium'),
+    hard: countFor('Hard'),
     ranking: matchedUser.profile?.ranking ?? null,
   };
 }
 
 function generateSVG(stats) {
   const totalDiff = stats.easy + stats.medium + stats.hard;
-  const easyPct = totalDiff > 0 ? (stats.easy / totalDiff) * 100 : 0;
-  const mediumPct = totalDiff > 0 ? (stats.medium / totalDiff) * 100 : 0;
-  const hardPct = totalDiff > 0 ? (stats.hard / totalDiff) * 100 : 0;
+  const barWidth = 455;
+  const easyW = totalDiff > 0 ? (barWidth * stats.easy) / totalDiff : 0;
+  const mediumW = totalDiff > 0 ? (barWidth * stats.medium) / totalDiff : 0;
+  const hardW = Math.max(0, barWidth - easyW - mediumW);
 
-  // Formatting numbers with commas
-  const formatNum = (n) => new Intl.NumberFormat().format(n);
+  const formatNum = (n) => new Intl.NumberFormat('en-US').format(n);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none">
+  <defs>
+    <clipPath id="lc-card-clip">
+      <rect x="0.5" y="0.5" width="494" height="194" rx="10" />
+    </clipPath>
+    <clipPath id="lc-bar-clip">
+      <rect x="20" y="164" width="455" height="8" rx="4" />
+    </clipPath>
+    <linearGradient id="lc-bg" x1="0" y1="0" x2="0" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121211" />
+      <stop offset="100%" stop-color="#0c0c0b" />
+    </linearGradient>
+    <linearGradient id="lc-sheen" x1="40" y1="0" x2="455" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2f0e8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e07449" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f2f0e8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
   <style>
-    .card {
-      fill: #1a1b26;
-      stroke: #1f2328;
-      stroke-width: 1px;
-      rx: 12px;
-    }
-    .title {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-weight: 500;
-      font-size: 10px;
-      fill: #7aa2f7;
-      letter-spacing: 0.14em;
-    }
-    .subtitle {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-weight: 600;
-      font-size: 14px;
-      fill: #ffffff;
-    }
-    .lc-badge {
-      fill: #ffa116;
-    }
-    .lc-badge-bg {
-      fill: rgba(255, 161, 22, 0.1);
-      rx: 8px;
-    }
-    .lc-badge-text {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-weight: bold;
-      font-size: 14px;
-      fill: #ffa116;
-    }
-    .link-text {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-size: 11px;
-      fill: #565f89;
-    }
-    .stat-box {
-      fill: rgba(255, 255, 255, 0.02);
-      stroke: rgba(255, 161, 22, 0.1);
-      stroke-width: 1px;
-      rx: 8px;
-    }
-    .stat-box-label {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-weight: 500;
-      font-size: 9px;
-      fill: #565f89;
-      letter-spacing: 0.16em;
-    }
-    .stat-box-value {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-weight: bold;
-      font-size: 15px;
-      fill: #ffa116;
-    }
-    .stat-tile {
-      fill: rgba(255, 255, 255, 0.02);
-      stroke-width: 1px;
-      rx: 8px;
-    }
-    .easy-tile { stroke: rgba(16, 185, 129, 0.1); }
-    .medium-tile { stroke: rgba(245, 158, 11, 0.1); }
-    .hard-tile { stroke: rgba(244, 63, 94, 0.1); }
-    
-    .tile-dot { rx: 50%; }
-    .easy-dot { fill: #10b981; }
-    .medium-dot { fill: #f59e0b; }
-    .hard-dot { fill: #f43f5e; }
-    
-    .tile-label {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-weight: 500;
-      font-size: 8px;
-      fill: #565f89;
-      letter-spacing: 0.16em;
-    }
-    .tile-value {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-weight: 600;
-      font-size: 13px;
-    }
-    .easy-value { fill: #10b981; }
-    .medium-value { fill: #f59e0b; }
-    .hard-value { fill: #f43f5e; }
-    
-    .dist-label {
-      font-family: 'Segoe UI', Ubuntu, Sans-Serif;
-      font-size: 8px;
-      fill: #565f89;
-      letter-spacing: 0.14em;
-    }
-    .dist-count {
-      font-family: monospace;
-      font-size: 8px;
-      fill: #565f89;
-    }
-    .progress-bg {
-      fill: rgba(255, 255, 255, 0.08);
-      rx: 3px;
-    }
-    .progress-easy { fill: #10b981; rx: 3px; }
-    .progress-medium { fill: #f59e0b; }
-    .progress-hard { fill: #f43f5e; rx: 3px; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
   </style>
 
-  <!-- Card Background -->
-  <rect width="493" height="193" x="1" y="1" class="card" />
+  <g clip-path="url(#lc-card-clip)">
+    <rect width="495" height="195" fill="url(#lc-bg)" />
+    <rect x="0" y="0.5" width="495" height="1" fill="url(#lc-sheen)" />
+  </g>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" stroke="#262624" stroke-width="1" />
 
   <!-- Top Brand Row -->
-  <g transform="translate(18, 18)">
-    <rect width="36" height="36" class="lc-badge-bg" />
-    <text x="18" y="22" text-anchor="middle" dominant-baseline="middle" class="lc-badge-text">LC</text>
-    
-    <text x="48" y="14" class="title">LEETCODE</text>
-    <text x="48" y="31" class="subtitle">Problem Solving Stats</text>
-    
-    <text x="444" y="20" text-anchor="end" class="link-text">View ↗</text>
-  </g>
+  <text x="20" y="28" class="mono" font-size="9.5" letter-spacing="1.3" fill="#e07449">03 · LEETCODE</text>
+  <text x="20" y="47" class="sans" font-size="14.5" font-weight="600" fill="#f2f0e8">Problem Solving</text>
+  <text x="475" y="38" text-anchor="end" class="mono" font-size="10.5" fill="#848178">@${USERNAME} ↗</text>
+  <line x1="20" y1="60" x2="475" y2="60" stroke="#222220" stroke-width="1" />
 
-  <!-- Solved Box (Full Width of Grid) -->
-  <g transform="translate(18, 68)">
-    <rect width="144" height="66" class="stat-box" />
-    <circle cx="16" cy="22" r="3" class="easy-dot" style="fill: #ffa116;" />
-    <text x="26" y="25" class="stat-box-label">SOLVED</text>
-    <text x="16" y="50" class="stat-box-value">${formatNum(stats.solved)}</text>
+  <!-- Solved Tile -->
+  <g transform="translate(20, 72)">
+    <rect width="131" height="62" rx="6" fill="#161614" stroke="#e07449" stroke-opacity="0.32" stroke-width="1" />
+    <rect x="14" y="15" width="5" height="5" fill="#e07449" />
+    <text x="25" y="21" class="mono" font-size="8.5" letter-spacing="1.2" fill="#848178">SOLVED</text>
+    <text x="14" y="49" class="sans" font-size="22" font-weight="600" fill="#e07449">${formatNum(stats.solved)}</text>
   </g>
 
   <!-- Easy Tile -->
-  <g transform="translate(172, 68)">
-    <rect width="94" height="42" class="stat-tile easy-tile" />
-    <circle cx="14" cy="15" r="3" class="tile-dot easy-dot" />
-    <text x="22" y="18" class="tile-label">EASY</text>
-    <text x="12" y="34" class="tile-value easy-value">${formatNum(stats.easy)}</text>
+  <g transform="translate(161, 72)">
+    <rect width="98" height="62" rx="6" fill="#161614" stroke="#262624" stroke-width="1" />
+    <rect x="12" y="15" width="5" height="5" fill="#73b58e" />
+    <text x="22" y="21" class="mono" font-size="8.5" letter-spacing="1.2" fill="#848178">EASY</text>
+    <text x="12" y="48" class="sans" font-size="19" font-weight="600" fill="#f2f0e8">${formatNum(stats.easy)}</text>
   </g>
 
   <!-- Medium Tile -->
-  <g transform="translate(276, 68)">
-    <rect width="94" height="42" class="stat-tile medium-tile" />
-    <circle cx="14" cy="15" r="3" class="tile-dot medium-dot" />
-    <text x="22" y="18" class="tile-label">MEDIUM</text>
-    <text x="12" y="34" class="tile-value medium-value">${formatNum(stats.medium)}</text>
+  <g transform="translate(269, 72)">
+    <rect width="98" height="62" rx="6" fill="#161614" stroke="#262624" stroke-width="1" />
+    <rect x="12" y="15" width="5" height="5" fill="#d4a359" />
+    <text x="22" y="21" class="mono" font-size="8.5" letter-spacing="1.2" fill="#848178">MEDIUM</text>
+    <text x="12" y="48" class="sans" font-size="19" font-weight="600" fill="#f2f0e8">${formatNum(stats.medium)}</text>
   </g>
 
   <!-- Hard Tile -->
-  <g transform="translate(380, 68)">
-    <rect width="94" height="42" class="stat-tile hard-tile" />
-    <circle cx="14" cy="15" r="3" class="tile-dot hard-dot" />
-    <text x="22" y="18" class="tile-label">HARD</text>
-    <text x="12" y="34" class="tile-value hard-value">${formatNum(stats.hard)}</text>
+  <g transform="translate(377, 72)">
+    <rect width="98" height="62" rx="6" fill="#161614" stroke="#262624" stroke-width="1" />
+    <rect x="12" y="15" width="5" height="5" fill="#d96c6c" />
+    <text x="22" y="21" class="mono" font-size="8.5" letter-spacing="1.2" fill="#848178">HARD</text>
+    <text x="12" y="48" class="sans" font-size="19" font-weight="600" fill="#f2f0e8">${formatNum(stats.hard)}</text>
   </g>
 
   <!-- Distribution Bar -->
-  <g transform="translate(172, 122)">
-    <text x="0" y="0" class="dist-label">DIFFICULTY DISTRIBUTION</text>
-    <text x="302" y="0" text-anchor="end" class="dist-count">${stats.easy}e · ${stats.medium}m · ${stats.hard}h</text>
-    
-    <!-- Progress Bar -->
-    <rect y="6" width="302" height="6" class="progress-bg" />
-    
-    <!-- Easy Pct -->
-    <rect y="6" width="${(302 * easyPct / 100).toFixed(1)}" height="6" class="progress-easy" />
-    
-    <!-- Medium Pct -->
-    <rect x="${(302 * easyPct / 100).toFixed(1)}" y="6" width="${(302 * mediumPct / 100).toFixed(1)}" height="6" class="progress-medium" />
-    
-    <!-- Hard Pct -->
-    <rect x="${(302 * (easyPct + mediumPct) / 100).toFixed(1)}" y="6" width="${(302 * hardPct / 100).toFixed(1)}" height="6" class="progress-hard" />
+  <text x="20" y="155" class="mono" font-size="8.5" letter-spacing="1.2" fill="#848178">DIFFICULTY DISTRIBUTION</text>
+  <text x="475" y="155" text-anchor="end" class="mono" font-size="9.5" fill="#9e9b90">${stats.easy} easy · ${stats.medium} med · ${stats.hard} hard</text>
+  <rect x="20" y="164" width="455" height="8" rx="4" fill="#1e1e1c" />
+  <g clip-path="url(#lc-bar-clip)">
+    <rect x="20" y="164" width="${easyW.toFixed(1)}" height="8" fill="#73b58e" />
+    <rect x="${(20 + easyW).toFixed(1)}" y="164" width="${mediumW.toFixed(1)}" height="8" fill="#d4a359" />
+    <rect x="${(20 + easyW + mediumW).toFixed(1)}" y="164" width="${hardW.toFixed(1)}" height="8" fill="#d96c6c" />
   </g>
-</svg>`;
+</svg>
+`;
 }
 
 async function main() {
   try {
-    console.log("Fetching LeetCode stats...");
+    console.log('Fetching LeetCode stats...');
     const stats = await getLeetCodeStats();
-    console.log("Fetched stats:", stats);
+    console.log('Fetched stats:', stats);
 
     const svgContent = generateSVG(stats);
     fs.writeFileSync('leetcode_stats.svg', svgContent);
-    console.log("Generated leetcode_stats.svg successfully!");
+    console.log('Generated leetcode_stats.svg successfully!');
   } catch (error) {
-    console.error("Failed to generate LeetCode SVG:", error);
+    console.error('Failed to generate LeetCode SVG:', error);
     process.exit(1);
   }
 }

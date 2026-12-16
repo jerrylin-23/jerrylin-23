@@ -1,216 +1,173 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Jerry Lin, Software Engineer" />
-
-### CS + Business Double Degree @ Waterloo & Laurier
-**Building cloud services, market data systems, and AI developer tools**
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Incoming+Software+Engineer+Intern+at+Amazon;Software+Engineer+Intern+at+RBC;C%2B%2B+order+books+%26+streaming+market+data;AI+developer+tools+%26+LLM+fine-tuning" alt="Typing SVG" />
+<a href="https://jerrylin23.vercel.app/">
+  <img src="banner.svg" width="100%" alt="Jerry Lin, Software Engineer" />
 </a>
 
-📍 Toronto, Ontario, Canada
+<br />
 
-[![Email](https://img.shields.io/badge/Email-jy3lin%40uwaterloo.ca-7dcfff?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1b26)](mailto:jy3lin@uwaterloo.ca)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7aa2f7?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1b26)](https://www.linkedin.com/in/jerrylin04)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-bb9af3?style=flat-square&logo=google-chrome&logoColor=white&labelColor=1a1b26)](https://jerrylin23.vercel.app/)
-[![GitHub Followers](https://img.shields.io/github/followers/jerrylin-23?label=Followers&style=flat-square&color=f7768e&logo=github&logoColor=white&labelColor=1a1b26)](https://github.com/jerrylin-23)
-![Profile Views](https://komarev.com/ghpvc/?username=jerrylin-23&color=9ece6a&style=flat-square&label=Profile+Views&labelColor=1a1b26)
+<p align="center">
+  <a href="https://jerrylin23.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-jerrylin23.vercel.app-e07449?style=flat-square&labelColor=111110" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jerrylin04"><img src="https://img.shields.io/badge/LinkedIn-jerrylin04-181816?style=flat-square&labelColor=111110" alt="LinkedIn" /></a>
+  <a href="mailto:jy3lin@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-jy3lin%40uwaterloo.ca-181816?style=flat-square&labelColor=111110" alt="Email" /></a>
+  <a href="https://leetcode.com/u/Jerry_lin23/"><img src="https://img.shields.io/badge/LeetCode-Jerry__lin23-181816?style=flat-square&labelColor=111110" alt="LeetCode" /></a>
+  <img src="https://komarev.com/ghpvc/?username=jerrylin-23&color=181816&style=flat-square&label=Views&labelColor=111110" alt="Profile Views" />
+</p>
+
+<sub>
+  <a href="#about">About</a> &nbsp;&middot;&nbsp;
+  <a href="#experience">Experience</a> &nbsp;&middot;&nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp;&middot;&nbsp;
+  <a href="#metrics">Metrics</a> &nbsp;&middot;&nbsp;
+  <a href="#technical-stack">Stack</a>
+</sub>
 
 </div>
 
----
+<br />
 
-## 📊 Statistics Dashboard
+<img src="divider.svg" width="100%" alt="" />
 
-<div align="center">
+## About
+
+Double-degree student in Computer Science at the **University of Waterloo** and Business Administration at **Wilfrid Laurier University** (expected Dec 2027). Currently finishing a Software Engineer internship at **Royal Bank of Canada** building cloud wealth services and enterprise AI agent tooling, and joining **Amazon** (Devices and Data Privacy) for Winter 2027. Previously completed two terms at **AutoTrader.ca** and a term at **HeadsUp Group & iVirtual**.
+
+My work focuses on systems that stay fast and legible under real load: MCP workflows for coding agents, distributed backends and data pipelines, fine-tuned models, and full-stack tools. Looking for **Summer 2027** Software, ML, or Data Engineering internships.
+
+Outside of work terms, I work through LeetCode and build game mods, including a [Granblue Fantasy Relink mod](https://www.nexusmods.com/granbluefantasyrelink/mods/54) with **29,000+ downloads** on Nexus Mods.
+
+<br />
+
+<img src="divider.svg" width="100%" alt="" />
+
+## Experience
+
+### Amazon · Incoming Software Engineer Intern
+<sub>Toronto, ON &middot; Jan 2027 - Apr 2027</sub>
+* Devices and Data Privacy
+
+### Royal Bank of Canada · Software Engineer Intern
+<sub>Toronto, ON &middot; Sept 2026 - Dec 2026</sub>
+* Built a Node.js/TypeScript CRM microservice on AWS and OpenShift serving **30,000+ requests/day** via REST and Apollo GraphQL APIs with Redis-cached auth tokens, feeding client data to wealth apps and enterprise AI agents.
+* Saved **$50,000+/year** by implementing an in-house MCP server to replace Salesforce MCP for CRM agents.
+* Reduced p95 latency by **70%** during peak load on AWS and Kubernetes (OpenShift) via Horizontal Pod Autoscaling (HPA), load balancing, and cluster-wide Redis rate limiting.
+* Cut Snowflake API response time by **600 ms** and added comprehensive error logging by migrating custom Axios REST integrations to the official Snowflake SDK.
+
+### AutoTrader.ca · Software Engineer Intern
+<sub>Toronto, ON &middot; Jan 2025 - Apr 2025, Sept 2025 - Dec 2025</sub>
+* Cut Python listings pipeline runtime from **4 hours** to under **15 minutes** across **500K+** listings on AWS using parallel workers and Redis caching for third-party API responses.
+* Cut failed-request investigation time by **26%** with structured, correlated JSON logging, exponential-backoff retries, and circuit breakers across production microservices.
+* Replaced manual weekly search reports for **20+** product stakeholders with Python ETL into PostgreSQL and Tableau.
+* Ranked **20K+** articles for editorial prioritization with a scikit-learn regression and cohort scoring engine.
+
+### HeadsUp Group & iVirtual · Software Engineer Intern
+<sub>Toronto, ON &middot; Jan 2024 - Apr 2024</sub>
+* Saved **300+ engineering hours/year** by consolidating **4** databases into a unified AWS data warehouse and automating sync pipelines across Dockerized Python and Node.js services.
+* Increased active users by **40%** in a Seattle Kraken NHL rewards pilot (**200+** users) via segmented SendGrid alerts.
+
+<br />
+
+<img src="divider.svg" width="100%" alt="" />
+
+## Selected Projects
+
 <table>
   <tr>
-    <td width="50%" align="center">
-      <img src="github_stats.svg" width="100%" alt="GitHub Stats" />
+    <td width="50%" valign="top">
+      <a href="https://github.com/jerrylin-23/pm-data-platform"><b>Prediction Markets Order Flow</b></a> <sup>↗</sup><br />
+      <sub><code>C++20</code> <code>Python</code> <code>Kafka</code> <code>SQLite</code> <code>FastAPI</code> <code>Parquet</code></sub><br /><br />
+      <ul>
+        <li>Processed <b>127 book states/s</b> across 8 live Polymarket markets (16 books) with durable SQLite storage, transactional Kafka workers, Kalshi WebSocket support, and sequence-gap recovery at <b>27 ms p99</b> latency.</li>
+        <li>Benchmarked a C++20 order book at <b>234K updates/s</b> (1,000 levels/side), <b>12x</b> Python reference throughput.</li>
+      </ul>
     </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=jerrylin-23&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak" />
+    <td width="50%" valign="top">
+      <a href="https://github.com/jerrylin-23/gh-pr-reviewer"><b>Agentic GitHub PR Reviewer</b></a> <sup>↗</sup><br />
+      <sub><code>Python</code> <code>Electron</code> <code>React</code> <code>TypeScript</code> <code>GitHub CLI</code></sub><br /><br />
+      <ul>
+        <li>Shipped a packaged macOS Electron app with <b>3 parallel AI agents</b> and a moderator verifying findings against the diff into one consensus report, achieving a <b>2.2x</b> wall-time speedup.</li>
+        <li>Added agent-failure fallbacks, isolated credentials in a token-guarded local API, and gated <code>gh</code> comment posts on approval.</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <img src="top_languages.svg" width="100%" alt="Top Languages" />
+    <td width="50%" valign="top">
+      <a href="https://github.com/jerrylin-23/DeepSeek-LeetCode-Oriented-Training"><b>DeepSeek-Coder Fine-Tuning</b></a> <sup>↗</sup><br />
+      <sub><code>Python</code> <code>PyTorch</code> <code>Hugging Face</code> <code>QLoRA</code> <code>Ollama</code></sub><br /><br />
+      <ul>
+        <li>Fine-tuned DeepSeek-Coder <b>6.7B</b> on <b>2,400</b> LeetCode problems with 4-bit QLoRA, raising pass@1 from <b>24% to 34%</b> (<b>28.6%</b> on hard problems) on a 100-problem benchmark.</li>
+        <li>Built a sandboxed test harness to score generated code, merged LoRA adapters, and exported weights to GGUF for Ollama.</li>
+      </ul>
     </td>
-    <td width="50%" align="center">
-      <img src="leetcode_stats.svg" width="100%" alt="LeetCode Stats" />
+    <td width="50%" valign="top">
+      <a href="https://github.com/jerrylin-23/tokenmaxxing"><b>MCP Handoff Portal</b></a> <sup>↗</sup><br />
+      <sub><code>Python</code> <code>FastMCP</code> <code>PyWebview</code> <code>Tailscale Funnel</code> <code>PyInstaller</code></sub><br /><br />
+      <ul>
+        <li>Built a desktop tool converting ChatGPT Web plans into structured Markdown specs for Codex CLI execution, splitting planning from implementation.</li>
+        <li>Exposed Git state and files over Tailscale Funnel through <b>5 FastMCP tools</b> scoped to one granted workspace with per-call permission checks, path-traversal blocking, and single-hostname lock.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jerrylin-23/IntelliCal"><b>IntelliCal</b></a> <sup>↗</sup> &nbsp;<sub>(<a href="https://www.youtube.com/shorts/UCFAg8bHJJc">Demo</a>)</sub><br />
+      <sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>Material 3</code> <code>Gemini AI</code> <code>Supabase</code></sub><br /><br />
+      <ul>
+        <li>Led sprint planning for a 4-person team across 4 sprints delivering a Kotlin Android app with Gemini meal analysis and Supabase authentication.</li>
+        <li>Cut nutrition estimate variability by <b>40%</b> with tuned JSON-mode retries and saved <b>20 seconds</b> per entry versus manual logging.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alpha-radar-b725ddaf6ce0.herokuapp.com/"><b>Alpha Radar</b></a> <sup>↗</sup> &nbsp;<sub>(<a href="https://github.com/jerrylin-23/Alpha_Radar">Repo</a>)</sub><br />
+      <sub><code>Python</code> <code>Flask</code> <code>React</code> <code>TypeScript</code> <code>pandas</code> <code>TradingView</code></sub><br /><br />
+      <ul>
+        <li>Vectorized pandas and NumPy scanner over <b>500+</b> S&amp;P 500 and Nasdaq 100 tickers detecting institutional price levels, fair value gaps, and equal highs and lows.</li>
+        <li>Event-driven backtesting engine recording a <b>74% win rate</b> across <b>700+</b> historical trades on NVDA, GOOGL, and AAPL with live TradingView charts.</li>
+      </ul>
     </td>
   </tr>
 </table>
 
-</div>
+<br />
 
----
+<img src="divider.svg" width="100%" alt="" />
 
-## 👋 About Me
-I study **Computer Science at the University of Waterloo** and **Business Administration at Wilfrid Laurier University**. I work as a **Software Engineer Intern at RBC Wealth Management**, building cloud services and data-access tools for AI agents. My projects include streaming market data systems, AI code review tools, and LLM fine-tuning.
-
-* 🏦 **Current work:** AWS and OpenShift services, REST and GraphQL APIs, and a migration to official Snowflake SDKs.
-* 🔭 **Recent project:** Prediction Markets Order Flow, with a C++20 order-book engine and durable market data capture.
-* 📦 **Upcoming:** Software Engineer Intern at Amazon from **January to April 2027**.
-
----
-
-## 🛠️ Technical Skills
-
-<details open>
-<summary><b>💻 Languages & Core Dev</b></summary>
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Shell_Script-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" />
-</p>
-</details>
-
-<details open>
-<summary><b>🤖 Machine Learning & AI</b></summary>
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/QLoRA-bb9af3?style=flat-square" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-</p>
-</details>
-
-<details open>
-<summary><b>🌐 Frameworks & Platforms</b></summary>
-<p align="left">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastMCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=android&logoColor=white" />
-</p>
-</details>
-
-<details open>
-<summary><b>⚙️ Cloud, Data & DevOps</b></summary>
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redpanda-E44030?style=flat-square" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
-</details>
-
----
-
-## 🚀 Featured Projects
-
-### 📡 [Prediction Markets Order Flow](https://github.com/jerrylin-23/pm-data-platform)
-<img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Kafka%20%2F%20Redpanda-231F20?style=flat-square&logo=apachekafka&logoColor=white" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-* **Order-book engine:** Reached **234K updates/s** at **1,000 levels per side**, **12×** the Python dictionary reference throughput in a local benchmark.
-* **Live capture:** Observed **127 book states/s** across **8 Polymarket markets** and **16 books** in a live capture run.
-* **Data pipeline:** Built durable SQLite capture, transactional Kafka workers, sequence-gap recovery, and a FastAPI/React dashboard.
-
-### 🔀 [MCP Handoff Portal (Tokenmaxxing)](https://github.com/jerrylin-23/tokenmaxxing)
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" /> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" /> <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white" />
-* **Plan to code:** Built a desktop tool that turns ChatGPT Web research and planning into structured Markdown handoff files for Codex CLI.
-* **Workspace access:** Exposed Git state and files through **5 FastMCP tools** over Tailscale Funnel, scoped to one granted workspace.
-* **Execution controls:** Added permission checks on every call, path-traversal blocking, and single-use local approvals tied to SHA-256 plan hashes.
-
-### 🧠 [DeepSeek LeetCode Fine-Tuning](https://github.com/jerrylin-23/DeepSeek-LeetCode-Oriented-Training)
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/QLoRA-bb9af3?style=flat-square" /> <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" />
-* **Model training:** Fine-tuned DeepSeek-Coder **6.7B** on **2,400** curated problems via QLoRA.
-* **Evaluation:** Increased pass@1 from **24% to 34%** on a fixed **100-problem** execution benchmark; hard-problem pass@1 reached **28.6%**.
-* **Local Deployment:** Built an evaluation harness with sandboxed execution, merged LoRA adapters, and exported to GGUF for local Ollama inference.
-
-### 🤖 [Agentic GitHub PR Reviewer](https://github.com/jerrylin-23/gh-pr-reviewer)
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_CLI-181717?style=flat-square&logo=github&logoColor=white" />
-* **Parallel review:** Cut review time **2.2×** with **3 AI agents** reviewing in parallel and a moderator that checks findings against the diff, filters false positives, and merges duplicates.
-* **Desktop interface:** Built an Electron macOS app with React and TypeScript, showing findings by severity beside code diffs.
-* **Review controls:** Added Python thread-pool fallbacks for agent or moderator failures and human approval before GitHub CLI posts comments.
-
-### 📈 [Alpha Radar](https://alpha-radar-b725ddaf6ce0.herokuapp.com/)
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/TradingView-2962FF?style=flat-square&logo=tradingview&logoColor=white" />
-* **Market scanner:** Built a pandas and NumPy scanner over **500+** S&P 500 and Nasdaq 100 tickers using yfinance data to detect fair value gaps and equal highs and lows.
-* **Historical simulation:** Recorded a **74% simulated win rate** across **700+** historical setups on NVDA, GOOGL, and AAPL.
-* **Dashboard:** Deployed a React/TypeScript interface with TradingView charts and WebSocket updates through a Flask API.
-
-### 📱 [IntelliCal](https://github.com/jerrylin-23/IntelliCal)
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini_Vision-8E75C2?style=flat-square&logo=googlegemini&logoColor=white" />
-* **Team delivery:** Led sprint planning for a **4-person team** across **4 sprints**, building a Kotlin Android app with Jetpack Compose, Gemini meal analysis, and Supabase authentication.
-* **Meal analysis:** Reduced response variability by **40%** on repeated meal photos through Gemini temperature tuning, JSON-mode responses, and client-side retries.
-* **Meal logging:** Reduced logging time by **20 seconds per entry** versus manual input, with structured calorie and macro fields, persistent sessions, and real-time sync.
-
-[Watch the demo](https://www.youtube.com/shorts/UCFAg8bHJJc)
-
----
-
-## 💼 Professional Experience
-
-### 📦 Incoming Software Engineer Intern @ Amazon
-*Toronto, ON · Jan 2027 to Apr 2027*
-
-### 🏦 Software Engineer Intern @ RBC Wealth Management
-*Toronto, ON · Sept 2026 to Present*
-
-* **Service performance:** Reduced p95 latency by **70%** during peak load for AWS and OpenShift wealth services through autoscaling, load balancing, and Redis rate limiting shared across clusters.
-* **AI data access:** Built CRM tools serving **30,000+ requests/day** through REST and Apollo GraphQL APIs in Node.js and TypeScript, with Redis-cached authentication tokens.
-* **Platform maintenance:** Leading the migration of custom Snowflake integrations to official Snowflake SDKs.
-
-### 🚘 Software Engineer Intern @ AutoTrader.ca
-*Toronto, ON · Jan 2025 to Apr 2025; Sept 2025 to Dec 2025*
-
-* **Data pipelines:** Cut Python pipeline runtime from **4 hours to under 15 minutes** for **500K+ listings** on AWS through parallel workers and Redis caching.
-* **Service reliability:** Cut failed-request investigation time by **26%** with correlated JSON logs, exponential-backoff retries, and circuit breakers.
-* **Reporting:** Replaced manual weekly reporting for **20+ product stakeholders** with Python ETL, PostgreSQL, and Tableau dashboards.
-* **Content scoring:** Ranked opportunities across **20K+ articles** using scikit-learn regression and cohort analysis.
-
-### 🎟️ Software Engineer Intern @ HeadsUp Group & iVirtual
-*Toronto, ON · Jan 2024 to Apr 2024*
-
-* **Data consolidation:** Saved **300+ engineering hours/year** by combining **4 databases** into one AWS data layer with automated sync across Dockerized Python and Node.js services.
-* **User engagement:** Increased active users by **40%** in a Seattle Kraken NHL rewards pilot with **200+ users** through a SendGrid notification platform with templates for each user segment.
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jerrylin-23&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
-</div>
-
----
-
-## 📫 Let's Connect!
+## Metrics
 
 <p align="center">
-  <a href="mailto:jy3lin@uwaterloo.ca">
-    <img src="https://img.shields.io/badge/Email-jy3lin@uwaterloo.ca-7dcfff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b26" alt="Email" />
+  <a href="https://github.com/jerrylin-23">
+    <img src="github_stats.svg" width="49%" alt="GitHub Stats" />
   </a>
-  <a href="https://www.linkedin.com/in/jerrylin04">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn" />
+  <a href="https://github.com/jerrylin-23">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=jerrylin-23&background=111110&border=262624&border_radius=10&ring=e07449&fire=e07449&currStreakLabel=e07449&sideNums=f2f0e8&currStreakNum=f2f0e8&sideLabels=9e9b90&dates=848178&stroke=262624" width="49%" alt="GitHub Streak" />
   </a>
-  <a href="https://jerrylin23.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-bb9af3?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1a1b26" alt="Portfolio" />
+</p>
+<p align="center">
+  <a href="https://github.com/jerrylin-23?tab=repositories">
+    <img src="top_languages.svg" width="49%" alt="Top Languages" />
+  </a>
+  <a href="https://leetcode.com/u/Jerry_lin23/">
+    <img src="leetcode_stats.svg" width="49%" alt="LeetCode Stats" />
   </a>
 </p>
 
-<!-- Keywords: Machine Learning Engineer · LLM Fine-Tuning · QLoRA · PyTorch · AI Agents · Full-Stack Developer · Python · TypeScript · React · Next.js · FastAPI · Data Engineering · AWS · Docker · Quantitative Finance -->
+<br />
+
+<img src="divider.svg" width="100%" alt="" />
+
+## Technical Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | `C/C++` `Python` `TypeScript` `JavaScript` `SQL` `Java` `Kotlin` `Bash` |
+| **Frameworks & APIs** | `React` `Apollo GraphQL` `REST` `Node.js` `Electron` `FastAPI` `Express.js` `Next.js` `Flask` `FastMCP` |
+| **Cloud & Tools** | `AWS (Lambda, S3, EC2)` `Kubernetes` `OpenShift` `Docker` `Redis` `Kafka` `PostgreSQL` `SQLite` `Snowflake` `Linux` `Git` `CI/CD` `MongoDB` |
+| **Libraries & ML** | `PyTorch` `Hugging Face` `LoRA/QLoRA` `scikit-learn` `pandas` `NumPy` `Parquet` |
+
+<br />
+
+<a href="mailto:jy3lin@uwaterloo.ca">
+  <img src="footer.svg" width="100%" alt="Open to Summer 2027 Software, ML, and Data Engineering Internships" />
+</a>
+
+<!-- Keywords: Software Engineer Intern · Machine Learning Engineer · Data Engineer · Agent Tooling · MCP · Distributed Backends · C++20 · Python · TypeScript · React · Node.js · Apollo GraphQL · AWS · Kubernetes · OpenShift · Redis · Kafka · PyTorch · QLoRA · Snowflake · Summer 2027 -->

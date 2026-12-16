@@ -28,6 +28,8 @@ jobs:
         run: node update_leetcode.js
 
       - name: Generate GitHub stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node update_github_stats.js
 
       - name: Commit and Push Changes

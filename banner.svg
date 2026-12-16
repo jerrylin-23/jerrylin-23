@@ -1,15 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 200" font-family="'Cascadia Code','Fira Code','SFMono-Regular',Consolas,monospace" font-size="20">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" fill="none">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="899" height="315" rx="10" />
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121211" />
+      <stop offset="100%" stop-color="#0c0c0b" />
+    </linearGradient>
+
+    <radialGradient id="accent-glow" cx="84%" cy="14%" r="46%">
+      <stop offset="0%" stop-color="#e07449" stop-opacity="0.12" />
+      <stop offset="55%" stop-color="#e07449" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#e07449" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="top-sheen" x1="80" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2f0e8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#f2f0e8" stop-opacity="0.12" />
+      <stop offset="72%" stop-color="#e07449" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#e07449" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
   <style>
-    .glyph { fill: #7aa2f7; white-space: pre; }
-    .tag   { fill: #565f89; font-size: 15px; letter-spacing: 2px; }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.42; }
+    }
+    .live-dot {
+      animation: pulse-dot 2.8s ease-in-out infinite;
+    }
   </style>
-  <g xml:space="preserve">
-    <text class="glyph" x="50%" text-anchor="middle" y="32">     ██╗███████╗██████╗ ██████╗ ██╗   ██╗   ██╗     ██╗███╗   ██╗</text>
-    <text class="glyph" x="50%" text-anchor="middle" y="56">     ██║██╔════╝██╔══██╗██╔══██╗╚██╗ ██╔╝   ██║     ██║████╗  ██║</text>
-    <text class="glyph" x="50%" text-anchor="middle" y="80">     ██║█████╗  ██████╔╝██████╔╝ ╚████╔╝    ██║     ██║██╔██╗ ██║</text>
-    <text class="glyph" x="50%" text-anchor="middle" y="104">██   ██║██╔══╝  ██╔══██╗██╔══██╗  ╚██╔╝     ██║     ██║██║╚██╗██║</text>
-    <text class="glyph" x="50%" text-anchor="middle" y="128">╚█████╔╝███████╗██║  ██║██║  ██║   ██║       ███████╗██║██║ ╚████║</text>
-    <text class="glyph" x="50%" text-anchor="middle" y="152"> ╚════╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝       ╚══════╝╚═╝╚═╝  ╚═══╝</text>
+
+  <!-- Base Surface -->
+  <g clip-path="url(#hero-clip)">
+    <rect width="900" height="316" fill="url(#bg-grad)" />
+    <rect width="900" height="316" fill="url(#accent-glow)" />
+
+    <!-- Subtle Architectural Grid Guides -->
+    <line x1="241" y1="0" x2="241" y2="316" stroke="#f2f0e8" stroke-opacity="0.028" stroke-width="1" />
+    <line x1="450" y1="0" x2="450" y2="316" stroke="#f2f0e8" stroke-opacity="0.028" stroke-width="1" />
+    <line x1="659" y1="0" x2="659" y2="316" stroke="#f2f0e8" stroke-opacity="0.028" stroke-width="1" />
+
+    <!-- Top Specular Hairline -->
+    <rect x="0" y="0.5" width="900" height="1" fill="url(#top-sheen)" />
   </g>
-  <text class="tag" x="50%" text-anchor="middle" y="184">SOFTWARE ENGINEER · SWE</text>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="899" height="315" rx="10" stroke="#262624" stroke-width="1" />
+
+  <!-- Top Metadata Header -->
+  <g>
+    <text x="32" y="29" class="mono" font-size="10" letter-spacing="1.2" fill="#848178">SOFTWARE ENGINEER · WATERLOO CS &amp; LAURIER BBA</text>
+    <text x="868" y="29" text-anchor="end" class="mono" font-size="10" letter-spacing="1.0" fill="#848178">43.47°N 80.54°W · TORONTO / WATERLOO</text>
+    <line x1="32" y1="44" x2="868" y2="44" stroke="#222220" stroke-width="1" />
+  </g>
+
+  <!-- Hero Name & Calm Statement -->
+  <g>
+    <text x="30" y="124" class="sans" font-size="58" font-weight="600" letter-spacing="-2.2" fill="#f2f0e8">Jerry Lin</text>
+
+    <text x="868" y="99" text-anchor="end" class="sans" font-size="15" font-weight="400" fill="#f2f0e8">Building agent tools, distributed backends,</text>
+    <text x="868" y="121" text-anchor="end" class="sans" font-size="15" font-weight="400" fill="#9e9b90">and applied ML systems.</text>
+  </g>
+
+  <!-- Numbered Disciplines Rule -->
+  <g>
+    <line x1="32" y1="154" x2="868" y2="154" stroke="#222220" stroke-width="1" />
+
+    <text x="32" y="177" class="mono" font-size="11.5" fill="#9e9b90">
+      <tspan fill="#e07449" font-size="10">01</tspan><tspan xml:space="preserve">  Agent Tooling</tspan>
+    </text>
+
+    <text x="198" y="177" class="mono" font-size="11.5" fill="#9e9b90">
+      <tspan fill="#e07449" font-size="10">02</tspan><tspan xml:space="preserve">  Distributed Backends</tspan>
+    </text>
+
+    <text x="418" y="177" class="mono" font-size="11.5" fill="#9e9b90">
+      <tspan fill="#e07449" font-size="10">03</tspan><tspan xml:space="preserve">  Applied ML</tspan>
+    </text>
+
+    <text x="868" y="177" text-anchor="end" class="mono" font-size="11" fill="#848178">@jerrylin-23</text>
+
+    <line x1="32" y1="192" x2="868" y2="192" stroke="#222220" stroke-width="1" />
+  </g>
+
+  <!-- Machined 4-Column Status Strip -->
+  <g>
+    <rect x="32" y="212" width="836" height="76" rx="6" fill="#161614" stroke="#262624" stroke-width="1" />
+    <line x1="241" y1="212" x2="241" y2="288" stroke="#262624" stroke-width="1" />
+    <line x1="450" y1="212" x2="450" y2="288" stroke="#262624" stroke-width="1" />
+    <line x1="659" y1="212" x2="659" y2="288" stroke="#262624" stroke-width="1" />
+
+    <!-- Column 1: NOW -->
+    <text x="48" y="232" class="mono" font-size="9" letter-spacing="1.3" fill="#848178">NOW</text>
+    <rect x="48" y="245" width="6" height="6" fill="#e07449" class="live-dot" />
+    <text x="61" y="252" class="sans" font-size="12.5" font-weight="600" fill="#f2f0e8">Royal Bank of Canada</text>
+    <text x="48" y="272" class="mono" font-size="10" fill="#848178">SWE Intern · Fall 2026</text>
+
+    <!-- Column 2: NEXT -->
+    <text x="257" y="232" class="mono" font-size="9" letter-spacing="1.3" fill="#848178">NEXT</text>
+    <text x="257" y="252" class="sans" font-size="12.5" font-weight="600" fill="#f2f0e8">Amazon</text>
+    <rect x="313" y="240" width="38" height="16" rx="3" fill="#e07449" fill-opacity="0.16" />
+    <text x="332" y="251.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#e07449">W '27</text>
+    <text x="257" y="272" class="mono" font-size="10" fill="#848178">Devices &amp; Data Privacy</text>
+
+    <!-- Column 3: DEGREE -->
+    <text x="466" y="232" class="mono" font-size="9" letter-spacing="1.3" fill="#848178">DEGREE</text>
+    <text x="466" y="252" class="sans" font-size="12" font-weight="600" fill="#f2f0e8">Waterloo CS + Laurier BBA</text>
+    <text x="466" y="272" class="mono" font-size="10" fill="#848178">Expected Dec 2027</text>
+
+    <!-- Column 4: SEEKING -->
+    <text x="675" y="232" class="mono" font-size="9" letter-spacing="1.3" fill="#848178">SEEKING</text>
+    <text x="675" y="252" class="sans" font-size="12.5" font-weight="600" fill="#f2f0e8">Summer 2027 Intern</text>
+    <text x="675" y="272" class="mono" font-size="10" fill="#848178">SWE · ML · Data</text>
+  </g>
 </svg>
