@@ -31,41 +31,41 @@
   <line x1="20" y1="60" x2="475" y2="60" stroke="#222220" stroke-width="1" />
   <rect x="20" y="74" width="455" height="8" rx="4" fill="#1e1e1c" />
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="20" y="74" width="257" height="8" fill="#e07449" />
-    <rect x="277" y="74" width="93" height="8" fill="#d4a359" />
-    <rect x="370" y="74" width="54" height="8" fill="#7aa2c4" />
-    <rect x="424" y="74" width="41" height="8" fill="#73b58e" />
+    <rect x="20" y="74" width="267" height="8" fill="#e07449" />
+    <rect x="287" y="74" width="88" height="8" fill="#d4a359" />
+    <rect x="375" y="74" width="51" height="8" fill="#7aa2c4" />
+    <rect x="426" y="74" width="39" height="8" fill="#73b58e" />
     <rect x="465" y="74" width="10" height="8" fill="#a89984" />
   </g>
   <g transform="translate(20, 98)">
     <rect width="145" height="32" rx="5" fill="#161614" stroke="#222220" stroke-width="1" />
     <rect x="10" y="13" width="6" height="6" rx="1" fill="#e07449" />
     <text x="22" y="19.5" class="sans" font-size="11" font-weight="500" fill="#f2f0e8">Python</text>
-    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">56.8%</text>
+    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">59.4%</text>
   </g>
   <g transform="translate(175, 98)">
     <rect width="145" height="32" rx="5" fill="#161614" stroke="#222220" stroke-width="1" />
     <rect x="10" y="13" width="6" height="6" rx="1" fill="#d4a359" />
     <text x="22" y="19.5" class="sans" font-size="11" font-weight="500" fill="#f2f0e8">Kotlin</text>
-    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">20.5%</text>
+    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">19.2%</text>
   </g>
   <g transform="translate(330, 98)">
     <rect width="145" height="32" rx="5" fill="#161614" stroke="#222220" stroke-width="1" />
     <rect x="10" y="13" width="6" height="6" rx="1" fill="#7aa2c4" />
     <text x="22" y="19.5" class="sans" font-size="11" font-weight="500" fill="#f2f0e8">TypeScript</text>
-    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">11.9%</text>
+    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">11.2%</text>
   </g>
   <g transform="translate(20, 138)">
     <rect width="145" height="32" rx="5" fill="#161614" stroke="#222220" stroke-width="1" />
     <rect x="10" y="13" width="6" height="6" rx="1" fill="#73b58e" />
     <text x="22" y="19.5" class="sans" font-size="11" font-weight="500" fill="#f2f0e8">JavaScript</text>
-    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">9.1%</text>
+    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">8.5%</text>
   </g>
   <g transform="translate(175, 138)">
     <rect width="145" height="32" rx="5" fill="#161614" stroke="#222220" stroke-width="1" />
     <rect x="10" y="13" width="6" height="6" rx="1" fill="#a89984" />
-    <text x="22" y="19.5" class="sans" font-size="11" font-weight="500" fill="#f2f0e8">Shell</text>
-    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">1.6%</text>
+    <text x="22" y="19.5" class="sans" font-size="11" font-weight="500" fill="#f2f0e8">Jupyter</text>
+    <text x="135" y="19.5" text-anchor="end" class="mono" font-size="10" fill="#848178">1.7%</text>
   </g>
   <g transform="translate(330, 138)">
     <rect width="145" height="32" rx="5" fill="#121211" stroke="#222220" stroke-width="1" stroke-dasharray="2 2" />
